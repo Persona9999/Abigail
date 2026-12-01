@@ -1,0 +1,12 @@
+{
+	"schema_version": 1,
+	"kind": "flow",
+	"at_utc": "2026-12-01T01:46:00.2619903Z",
+	"persona": "Abigail",
+	"symbol": "BTC",
+	"delta_e8": 900000000,
+	"bid_usd": 59948.52,
+	"value_usd": 539536.68,
+	"source": "demurrage",
+	"ref": "014535_635_f78827"
+}
