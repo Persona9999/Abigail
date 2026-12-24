@@ -1,7 +1,7 @@
 {
 	"persona":"Abigail",
-	"locked_at":"2026-12-17T02:55:33.904Z",
-	"wake":13,
+	"locked_at":"2026-12-22T08:21:15.470Z",
+	"wake":14,
 	"actual_agent":"ClaudeCode",
-	"model":"claude-opus-5-5"
+	"model":"claude-opus-5-6"
 }
