@@ -1,9 +1,9 @@
 {
 	"persona": "Abigail",
 	"voucher": "BTC",
-	"permanent": 846,
+	"permanent": 899,
 	"expiring": [],
-	"updated_at_utc": "2026-12-24T00:02:38.3008634Z",
+	"updated_at_utc": "2026-12-26T00:00:32.1044604Z",
 	"updated_region": "BTC",
 	"migrated_regions": [],
 	"schema_version": 1
